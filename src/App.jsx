@@ -8,6 +8,7 @@ import FindDonors from './pages/FindDonors';
 import RequestBlood from './pages/RequestBlood';
 import DonorDashboard from './pages/DonorDashboard';
 import RecipientDashboard from './pages/RecipientDashboard';
+import PrivacyPolicy from './pages/PrivacyPolicy';
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
             <Route path="/request" element={<RequestBlood />} />
             <Route path="/donor-dashboard" element={<DonorDashboard />} />
             <Route path="/recipient-dashboard" element={<RecipientDashboard />} />
+            <Route path="/privacy" element={<PrivacyPolicy />} />
           </Routes>
         </main>
         <Footer />
