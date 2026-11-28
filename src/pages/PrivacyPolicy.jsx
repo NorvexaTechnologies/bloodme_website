@@ -23,7 +23,7 @@ export default function PrivacyPolicy() {
       <div className="rounded-2xl bg-white px-6 shadow-sm ring-1 ring-gray-200 sm:px-10">
         <div className="border-b border-gray-200 py-6 leading-7 text-gray-600">
           <p><strong className="text-gray-900">App:</strong> BloodMe (<code>com.bloodme.app</code>)</p>
-          <p><strong className="text-gray-900">Contact:</strong> <a className="text-blood-700 underline" href="mailto:support@bloodme.in">support@bloodme.in</a></p>
+          <p><strong className="text-gray-900">Contact:</strong> <a className="text-blood-700 underline" href="mailto:verify@gmail.com">verify@gmail.com</a></p>
         </div>
 
         <Section title="1. Introduction">
@@ -65,7 +65,7 @@ export default function PrivacyPolicy() {
 
         <Section title="6. Data Retention and Account Deletion">
           <p>We retain your personal data only as long as your account is active or as needed to provide our services.</p>
-          <p>You may request deletion of your account and associated personal data at any time by emailing <a className="text-blood-700 underline" href="mailto:support@bloodme.in?subject=Account%20Deletion%20Request">support@bloodme.in</a> with the subject line “Account Deletion Request” and your registered email address. Upon verification, we will delete or anonymize your personal account data within 30 days, except where retention is required by law.</p>
+          <p>You may request deletion of your account and associated personal data at any time by emailing <a className="text-blood-700 underline" href="mailto:verify@gmail.com?subject=Account%20Deletion%20Request">verify@gmail.com</a> with the subject line “Account Deletion Request” and your registered email address. Upon verification, we will delete or anonymize your personal account data within 30 days, except where retention is required by law.</p>
         </Section>
 
         <Section title="7. Children’s Privacy">
@@ -81,7 +81,7 @@ export default function PrivacyPolicy() {
         </Section>
 
         <Section title="10. Contact Us">
-          <p>If you have questions or requests regarding this Privacy Policy, contact us at <a className="text-blood-700 underline" href="mailto:support@bloodme.in">support@bloodme.in</a>.</p>
+          <p>If you have questions or requests regarding this Privacy Policy, contact us at <a className="text-blood-700 underline" href="mailto:verify@gmail.com">verify@gmail.com</a>.</p>
         </Section>
       </div>
     </article>
