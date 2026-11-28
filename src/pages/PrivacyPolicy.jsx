@@ -23,12 +23,11 @@ export default function PrivacyPolicy() {
       <div className="rounded-2xl bg-white px-6 shadow-sm ring-1 ring-gray-200 sm:px-10">
         <div className="border-b border-gray-200 py-6 leading-7 text-gray-600">
           <p><strong className="text-gray-900">App:</strong> BloodMe (<code>com.bloodme.app</code>)</p>
-          <p><strong className="text-gray-900">Developer / Organization:</strong> Norvexa Technologies</p>
           <p><strong className="text-gray-900">Contact:</strong> <a className="text-blood-700 underline" href="mailto:support@bloodme.in">support@bloodme.in</a></p>
         </div>
 
         <Section title="1. Introduction">
-          <p>Norvexa Technologies (“we,” “our,” or “us”) operates the BloodMe mobile application (the “App”). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use the App. By using BloodMe, you agree to the collection and use of information in accordance with this policy.</p>
+          <p>This Privacy Policy explains how BloodMe (“we,” “our,” or “us”) collects, uses, discloses, and safeguards your information when you use the BloodMe mobile application (the “App”). By using BloodMe, you agree to the collection and use of information in accordance with this policy.</p>
         </Section>
 
         <Section title="2. Information We Collect">
@@ -83,7 +82,6 @@ export default function PrivacyPolicy() {
 
         <Section title="10. Contact Us">
           <p>If you have questions or requests regarding this Privacy Policy, contact us at <a className="text-blood-700 underline" href="mailto:support@bloodme.in">support@bloodme.in</a>.</p>
-          <p><strong className="text-gray-900">Developer / Organization:</strong> Norvexa Technologies</p>
         </Section>
       </div>
     </article>
